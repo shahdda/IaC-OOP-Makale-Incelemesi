@@ -8,3 +8,13 @@ Genel Amacli Programlama Dilleri (GPL) kullanan Kod Olarak Altyapi (IaC) cerceve
 - **AS1:** GPL tabanli IaC cercevelerinde SOLID ilkelerinden yararlanmak, isaretleme tabanli IaC'nin bakim kolayligi sorunlarini azaltir mi?
 - **AS2:** Kapsulleme, soyutlama, kalitim ve cok bicimlilik gibi temel OOP kavramlari AWS CDK'daki Stack ve Construct yapilari uzerinden nasil gerceklestirilir?
 - **AS3:** SOLID tabanli IaC kodu, esdeger CloudFormation sablonlariyla karsilastirildiginda modulerlik, okunabilirlik, esneklik ve karmasiklik acisindan nasil degerlendirilir?
+
+## 2. Kullanilan Yontem ve Teknolojik Yaklasimlar
+Yazarlar TypeScript ile AWS CDK kullanarak gercek dunyayi temsil eden, cok katmanli dagitik bir web uygulamasinin altyapisini tanimlayan bir referans proje gelistirmislerdir (Istemci tarafi, Sunucu tarafi ve Veritabani katmanlari).
+
+### 2.1 SRP'nin Stack Duzeyinde Uygulanmasi
+Uygulama Tek Sorumluluk Ilkesi (SRP) dogrultusunda dort bagimsiz Stack'e bolunmustur:
+1. **Frontend Stack:** Kullanici arayuzu icerigini sunar (Route 53, CloudFront, S3).
+2. **Authentication Stack:** Kimlik dogrulama ve yetkilendirme islemlerini yonetir (Amazon Cognito).
+3. **Backend Stack:** Temel is mantigini ve API hizmetlerini barindirir (API Gateway, AWS Lambda).
+4. **Data Stack:** Verilerin saklanmasi ve kaliciligindan sorumludur (Amazon DynamoDB).
