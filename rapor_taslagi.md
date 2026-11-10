@@ -18,3 +18,15 @@ Uygulama Tek Sorumluluk Ilkesi (SRP) dogrultusunda dort bagimsiz Stack'e bolunmu
 2. **Authentication Stack:** Kimlik dogrulama ve yetkilendirme islemlerini yonetir (Amazon Cognito).
 3. **Backend Stack:** Temel is mantigini ve API hizmetlerini barindirir (API Gateway, AWS Lambda).
 4. **Data Stack:** Verilerin saklanmasi ve kaliciligindan sorumludur (Amazon DynamoDB).
+
+## 3. Bulgular ve OOP / SOLID Ilkeleriyle Iliski
+### 3.1 Dort Temel OOP Kavrami
+- **Kapsulleme (Encapsulation):** Construct yapilari bulut kaynaklarini ve yapilandirmalarini sinif icinde gizler.
+- **Soyutlama (Abstraction):** IApiAuthConfig ve IApiDnsConfig arayuzleri yapilandirma davranisini soyutlar.
+- **Kalitim (Inheritance):** ApiConstruct, RestApi sinifini genisletir; Backend Lambda ise Base Lambda sinifini miras alir.
+- **Cok Bicimlilik (Polymorphism):** Ayni arayuzu uygulayan farkli yapilandirma siniflari ortama gore birbirinin yerine kullanilabilir.
+
+### 3.2 SOLID Ilkeleri Degerlendirmesi
+- **SRP & ISP:** Kimlik dogrulama ve DNS icin kucuk, amaca ozel arayuzler tanimlanarak derin kalitim yerine bilesim (composition) desteklenmistir.
+- **DIP:** Ust seviye bilesenler somut uygulamalara degil arayuz soyutlamalarina baglidir.
+- **Riskler:** Asiri soyutlama kucuk projelerde bilissel yuku ve ogrenme egrisini artirabilir.
