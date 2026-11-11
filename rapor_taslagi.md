@@ -30,3 +30,9 @@ Uygulama Tek Sorumluluk Ilkesi (SRP) dogrultusunda dort bagimsiz Stack'e bolunmu
 - **SRP & ISP:** Kimlik dogrulama ve DNS icin kucuk, amaca ozel arayuzler tanimlanarak derin kalitim yerine bilesim (composition) desteklenmistir.
 - **DIP:** Ust seviye bilesenler somut uygulamalara degil arayuz soyutlamalarina baglidir.
 - **Riskler:** Asiri soyutlama kucuk projelerde bilissel yuku ve ogrenme egrisini artirabilir.
+
+## 5. Literatur Karsilastirmasi ve Alanin Gelisimi
+- **Kiran vd. (1997):** Kucuk olcekli deneylerde OOP surumlerinde bakim degisikliklerinin daha yerel oldugu gorulmustur.
+- **Harrison vd. (2000):** Derin kalitim hiyerarsilerinin sistemi anlamayi ve degistirmeyi zorlastirdigi kanitlanmistir.
+- **Lim vd. (2005):** Gercek dunya kredi karti onay sisteminde OOP olmayan surumun 3 ila 6 kat daha fazla bakim cabasi gerektirdigi gosterilmistir.
+- **Guerriero vd. (2019) & Sokolowski vd. (2023):** YAML/JSON tabanli IaC araclarinin buyuk olcekli bulut mimarilerinde okunabilirlik ve modulerlik sinirlarini ortaya koymustur.
