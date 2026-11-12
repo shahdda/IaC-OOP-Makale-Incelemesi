@@ -36,3 +36,8 @@ Uygulama Tek Sorumluluk Ilkesi (SRP) dogrultusunda dort bagimsiz Stack'e bolunmu
 - **Harrison vd. (2000):** Derin kalitim hiyerarsilerinin sistemi anlamayi ve degistirmeyi zorlastirdigi kanitlanmistir.
 - **Lim vd. (2005):** Gercek dunya kredi karti onay sisteminde OOP olmayan surumun 3 ila 6 kat daha fazla bakim cabasi gerektirdigi gosterilmistir.
 - **Guerriero vd. (2019) & Sokolowski vd. (2023):** YAML/JSON tabanli IaC araclarinin buyuk olcekli bulut mimarilerinde okunabilirlik ve modulerlik sinirlarini ortaya koymustur.
+
+## 6. Kisisel Degerlendirme ve Gelistirme Onerileri
+- **Nicel Olcum Eksikligi:** Makaledeki bakim kolayligi artisi nitel degerlendirmeye dayanmaktadir; kod satiri, baglasim (coupling) ve hata orani gibi nicel metriklerle desteklenmelidir.
+- **Olcege Uygun Tasarim:** SOLID ilkeleri her kucuk projede ayni duzeyde uygulanmamali, YAGNI ilkesi gozetilmelidir.
+- **Test Edilebilirlik:** DIP ilkesinin sagladigi test kolayligi AWS CDK assertion testleri ve mock siniflarla gosterilmelidir.
