@@ -41,3 +41,18 @@ Uygulama Tek Sorumluluk Ilkesi (SRP) dogrultusunda dort bagimsiz Stack'e bolunmu
 - **Nicel Olcum Eksikligi:** Makaledeki bakim kolayligi artisi nitel degerlendirmeye dayanmaktadir; kod satiri, baglasim (coupling) ve hata orani gibi nicel metriklerle desteklenmelidir.
 - **Olcege Uygun Tasarim:** SOLID ilkeleri her kucuk projede ayni duzeyde uygulanmamali, YAGNI ilkesi gozetilmelidir.
 - **Test Edilebilirlik:** DIP ilkesinin sagladigi test kolayligi AWS CDK assertion testleri ve mock siniflarla gosterilmelidir.
+
+## 7. Sonuc ve Genel Degerlendirme
+
+Nevesinjac ve Tan'in (2025) calismasi, OOP ve SOLID ilkelerinin GPL tabanli IaC projelerinde bakim yapilabilirligi gelistirme potansiyelini incelemektedir.
+
+AWS CDK kullanilarak Stack ve Construct yapilarinin modulerlik, okunabilirlik ve esneklik acisindan katkisi degerlendirilmistir.
+
+Bununla birlikte, yaklasimin nicel olcumlerle desteklenmesi ve farkli IaC araclarinda test edilmesi gerekmektedir.
+
+## Kaynakca
+
+- Nevesinjac, M. & Tan, Q. (2025). Enhancing Infrastructure-as-Code with Object-Oriented Programming for Improving Maintainability.
+- Kiran, G. A., Haripriya, S. & Jalote, P. (1997). Effect of object orientation on maintainability of software.
+- Harrison, R., Counsell, S. & Nithi, R. (2000). Experimental assessment of the effect of inheritance on the maintainability of object-oriented systems.
+- Lim, J. S., Jeong, S. R. & Schach, S. R. (2005). An empirical investigation of the impact of the object-oriented paradigm on the maintainability of real-world mission-critical software.
